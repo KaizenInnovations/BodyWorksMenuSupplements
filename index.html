@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaizen Body Works - Supplements</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Use a nice, readable font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar styling for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #2d3748; /* dark gray */
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #00bf63;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00994f;
+        }
+        /* Custom styles for the brand color */
+        .brand-bg {
+            background-color: #00bf63;
+        }
+        .brand-text {
+            color: #00bf63;
+        }
+        .brand-border {
+            border-color: #00bf63;
+        }
+        .brand-hover:hover {
+            background-color: #00994f;
+        }
+        /* Animation for hover */
+        .product-card {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 flex flex-col items-center justify-start min-h-screen p-4 sm:p-6">
+
+    <!-- Main Container -->
+    <div class="w-full max-w-2xl bg-gray-800 rounded-3xl shadow-xl p-6 sm:p-8 space-y-8">
+
+        <!-- Header Section -->
+        <header class="flex flex-col items-center text-center space-y-4">
+            <!-- Brand Logo/Name -->
+            <div class="w-24 h-24 bg-gray-700 rounded-full overflow-hidden">
+                <!-- Image for the brand logo -->
+                <img src="https://i.imgur.com/FhkDMTD.jpeg" alt="Kaizen Body Works Logo" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/100x100/374151/e5e7eb?text=Logo'">
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-bold text-white">Kaizen Body Works</h1>
+            <p class="text-gray-300 max-w-md">Discover our premium supplements designed to help you achieve your wellness goals.</p>
+        </header>
+
+        <!-- Supplement Links Section -->
+        <section class="space-y-6">
+            <h2 class="text-2xl sm:text-3xl font-semibold text-gray-100 text-center">Our Products</h2>
+
+            <!-- Product Link 1 -->
+            <a href="https://buy.stripe.com/cNieVcafFbribLu4Xk04801" target="_blank" rel="noopener noreferrer" class="product-card flex items-center bg-gray-700 rounded-xl p-4 sm:p-6 transition-all duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-green-500 focus:ring-opacity-50">
+                <div class="flex-shrink-0 w-16 h-16 sm:w-20 sm:h-20 bg-gray-600 rounded-lg brand-border border-2 overflow-hidden">
+                    <!-- Product image -->
+                    <img src="https://i.imgur.com/WrNLzkb.jpeg" alt="Creatine Monohydrate" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/80x80/4b5563/e5e7eb?text=Product'">
+                </div>
+                <div class="ml-4 flex-grow">
+                    <h3 class="text-lg sm:text-xl font-semibold text-white">Creatine Monohydrate</h3>
+                    <p class="text-gray-300 mt-1 text-sm sm:text-base">Boost your workout performance, increase bone density and get a cognitive boost with Creatine Monohydrate.</p>
+                </div>
+                <span class="ml-4 text-white font-bold py-2 px-4 rounded-full brand-bg transition duration-200">$34.98</span>
+            </a>
+
+            <!-- Product Link 2 -->
+            <a href="https://buy.stripe.com/5kQfZg5Zp0ME6ra61o04800" target="_blank" rel="noopener noreferrer" class="product-card flex items-center bg-gray-700 rounded-xl p-4 sm:p-6 transition-all duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-green-500 focus:ring-opacity-50">
+                <div class="flex-shrink-0 w-16 h-16 sm:w-20 sm:h-20 bg-gray-600 rounded-lg brand-border border-2 overflow-hidden">
+                    <!-- Product image -->
+                    <img src="https://i.imgur.com/WrNLzkb.jpeg" alt="Creatine Monohydrate" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/80x80/4b5563/e5e7eb?text=Product'">
+                </div>
+                <div class="ml-4 flex-grow">
+                    <h3 class="text-lg sm:text-xl font-semibold text-white">Creatine Monohydrate</h3>
+                    <p class="text-gray-300 mt-1 text-sm sm:text-base">Boost your workout performance, increase bone density and get a cognitive boost with Creatine Monohydrate.</p>
+                </div>
+                <span class="ml-4 text-white font-bold py-2 px-4 rounded-full brand-bg transition duration-200">Subscribe $29.98</span>
+            </a>
+
+        </section>
+
+        <!-- Divider -->
+        <hr class="border-gray-700">
+
+        <!-- Affiliate Links Section -->
+        <section class="space-y-6">
+            <h2 class="text-2xl sm:text-3xl font-semibold text-gray-100 text-center">My Recommendations</h2>
+            <p class="text-gray-300 text-center">Here are some of my favorite or useful tools and product recommendations.</p>
+
+            <!-- Affiliate Link 1 -->
+            <a href="https://www.ultalabtests.com/partners/swolecast/testing/weekly-promotions/" target="_blank" rel="noopener noreferrer" class="block text-center w-full bg-gray-700 rounded-full py-4 px-6 font-semibold text-gray-200 transition duration-200 ease-in-out hover:brand-bg hover:text-white hover:shadow-md focus:outline-none focus:ring-4 focus:ring-green-500 focus:ring-opacity-50">
+                Ulta Labs Blood Tests
+            </a>
+
+        </section>
+
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="mt-8 text-center text-gray-400 text-sm">
+    </footer>
+
+</body>
+</html>
